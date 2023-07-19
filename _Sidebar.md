@@ -11,7 +11,7 @@
 - [4.사용 함수](#4-사용-함수)
 
 #### [추가기능](#추가-기능)
-- [GenieTree.getIsBlockLog](#1-timberprintcallerstatckvararg-args-any)
+- [GenieTree.getIsBlockLog](#1-genietreegetisblocklog)
 - [GenieLog.setLoggable](#2-genielogsetloggable)
 - [GenieLog.printCallerStatck](#3-genielogprintcallerstatckvararg-args-any)
 - [GenieLog.printCallerStackUML](#4-genielogprintcallerstackumlvararg-args-any)
