@@ -52,9 +52,9 @@ dependencies {
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.0'
 
     // Import GenieLogger Dependency
-    implementation 'com.kt.gigagenie:genielogger:1.0.1@aar'
+    implementation 'com.kt.gigagenie:genielogger:1.0.3@aar'
     
-    // 가장 최근의 릴리스 버전 Import
+    // 가장 최근의 릴리스 버전 Import 방법
     // implementation 'com.kt.gigagenie:genielogger:latest.release@aar'
 }
 ```
