@@ -5,10 +5,10 @@
 - [로그 관리 기능](#로그-관리-기능)
 - [로그 ON/OFF 상태 값 설정 방법](#로그-ON/OFF-상태-값-설정-방법)
 - [라이브러리 사용법](#라이브러리-사용법)
-- [1.라이브러리 Download](#1-라이브러리-Download)
-- [2.Maven repository url 추가](#2-Maven-repository-url-추가)
-- [3.초기화](#3-초기화)
-- [4.사용 함수](#4-사용-함수)
+  - [1.라이브러리 Download](#1-라이브러리-download)
+  - [2.Maven repository url 추가](#2-maven-repository-url-추가)
+  - [3.초기화](#3-초기화)
+  - [4.사용 함수](#4-사용-함수)
 
 #### [추가기능](#추가-기능)
 - [GenieTree.getIsBlockLog](#1-genietreegetisblocklog)
