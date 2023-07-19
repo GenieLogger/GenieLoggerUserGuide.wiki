@@ -12,6 +12,6 @@
 
 #### [추가기능](#추가-기능)
 - [GenieTree.getIsBlockLog](#1-genietreegetisblocklog)
-- [GenieLog.setLoggable](#2-genielogsetloggable)
+- [GenieLog.setLoggable](#2-genielogsetloggableisloggable-boolean)
 - [GenieLog.printCallerStatck](#3-genielogprintcallerstatckvararg-args-any)
 - [GenieLog.printCallerStackUML](#4-genielogprintcallerstackumlvararg-args-any)
