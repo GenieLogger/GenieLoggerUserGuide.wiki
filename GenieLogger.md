@@ -1,7 +1,7 @@
 ## 시작하시기 전에
 
 - Android TV 계열 단말(지니TV 셋톱박스A, 지니TV 셋톱박스3, ...)에서는 누구나 개발자 모드를 통해 단말 내 로그를 볼 수 있어 로그 관리가 필수입니다.
-- Timber 라이브러리를 기반으로 기가지니 단말 상황에 맞춘 공통 로그 관리 라이브러리입니다.
+- Timber 라이브러리 오픈소스를 기반으로 기가지니 단말 상황에 맞춘 공통 로그 관리 라이브러리입니다.
 
 ## 소개
 
@@ -52,7 +52,7 @@ dependencies {
     // Import GenieLogger Dependency
     implementation 'com.kt.gigagenie:genielogger:1.0.1@aar'
     
-	// 가장 최근의 릴리스 버전 Import
+    // 가장 최근의 릴리스 버전 Import
     // implementation 'com.kt.gigagenie:genielogger:latest.release@aar'
 }
 ```
@@ -168,4 +168,5 @@ GenieLog.printCallerStackUML("genielogger")
     시퀀스 다이어그램을 생성할 수 있습니다
 
 <img width="952" alt="printCallerStackUMLEditor" src="https://github.com/GenieLogger/GenieLoggerUserGuide/assets/32185875/d474f8eb-51f9-4458-a863-7ca6f88037f4">
+
 ![printCallerStackUMLDiagram](https://github.com/GenieLogger/GenieLoggerUserGuide/assets/32185875/d391e5cf-a47f-42fe-af00-50243abfc125)
